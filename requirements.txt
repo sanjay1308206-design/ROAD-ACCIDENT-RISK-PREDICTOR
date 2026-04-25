@@ -1,0 +1,23 @@
+# ─── Core ML ──────────────────────────────────────────────────────────────────
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# ─── Multi-Agent / LLM Orchestration ─────────────────────────────────────────
+langgraph>=0.2.0
+langchain-core>=0.2.0
+
+# ─── API ──────────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.6.0
+
+# ─── Frontend ─────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+folium>=0.16.0
+streamlit-folium>=0.20.0
+
+# ─── HTTP client (for Streamlit → FastAPI calls) ──────────────────────────────
+requests>=2.31.0
